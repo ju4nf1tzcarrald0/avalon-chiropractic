@@ -1,0 +1,9 @@
+# Robots.txt for Avalon Chiropractic
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://avalon-chiropractic.netlify.app/sitemap.xml
+
+# Crawl-delay (optional, be nice to the server)
+Crawl-delay: 1
